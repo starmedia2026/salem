@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 47% 4%;
+  --foreground: 213 31% 91%;
+  --card: 222 47% 6%;
+  --card-foreground: 213 31% 91%;
+  --popover: 222 47% 4%;
+  --popover-foreground: 213 31% 91%;
+  --primary: 210 100% 52%;
+  --primary-foreground: 222 47% 4%;
+  --secondary: 222 47% 11%;
+  --secondary-foreground: 213 31% 91%;
+  --muted: 222 47% 11%;
+  --muted-foreground: 215.4 16.3% 56.9%;
+  --accent: 216 34% 17%;
+  --accent-foreground: 210 40% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 216 34% 17%;
+  --input: 216 34% 17%;
+  --ring: 210 100% 52%;
+  --radius: 1.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply text-foreground selection:bg-primary/30 min-h-screen;
+    background: radial-gradient(circle at top right, #0c1e3a 0%, #020617 100%);
+    background-attachment: fixed;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+.glass-card {
+  @apply bg-white/[0.03] backdrop-blur-2xl border border-white/[0.08] shadow-[0_20px_50px_rgba(0,0,0,0.4)];
+}
+
+.glow-blue {
+  text-shadow: 0 0 30px rgba(0, 163, 255, 0.4);
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.section-blur {
+  @apply absolute rounded-full blur-[120px] opacity-30 pointer-events-none;
+}
+
+/* حركة النقاط الثلاث للتحميل */
+.dot-typing {
+  position: relative;
+  left: -9999px;
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  background-color: #00a3ff;
+  color: #00a3ff;
+  box-shadow: 9984px 0 0 0 #00a3ff, 9999px 0 0 0 #00a3ff, 10014px 0 0 0 #00a3ff;
+  animation: dot-typing 1.5s infinite linear;
+}
+
+@keyframes dot-typing {
+  0% {
+    box-shadow: 9984px 0 0 0 #00a3ff, 9999px 0 0 0 #00a3ff, 10014px 0 0 0 #00a3ff;
+  }
+  16.667% {
+    box-shadow: 9984px -10px 0 0 #00a3ff, 9999px 0 0 0 #00a3ff, 10014px 0 0 0 #00a3ff;
+  }
+  33.333% {
+    box-shadow: 9984px 0 0 0 #00a3ff, 9999px 0 0 0 #00a3ff, 10014px 0 0 0 #00a3ff;
+  }
+  50% {
+    box-shadow: 9984px 0 0 0 #00a3ff, 9999px -10px 0 0 #00a3ff, 10014px 0 0 0 #00a3ff;
+  }
+  66.667% {
+    box-shadow: 9984px 0 0 0 #00a3ff, 9999px 0 0 0 #00a3ff, 10014px 0 0 0 #00a3ff;
+  }
+  83.333% {
+    box-shadow: 9984px 0 0 0 #00a3ff, 9999px 0 0 0 #00a3ff, 10014px -10px 0 0 #00a3ff;
+  }
+  100% {
+    box-shadow: 9984px 0 0 0 #00a3ff, 9999px 0 0 0 #00a3ff, 10014px 0 0 0 #00a3ff;
+  }
+}

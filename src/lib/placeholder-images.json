@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "salem-profile",
+      "description": "Portrait of Salem Al-Oubathani, professional and friendly",
+      "imageUrl": "https://i.postimg.cc/c4fHsTnm/Screenshot-20260604-221055-Instagram.jpg",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "content-bg",
+      "description": "Abstract digital creativity background",
+      "imageUrl": "https://picsum.photos/seed/digital/1200/800",
+      "imageHint": "abstract digital"
+    }
+  ]
+}
